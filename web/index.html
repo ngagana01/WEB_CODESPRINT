@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>No-due Clearance system</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-shape"></div>
+  <main class="container">
+    <section id="landing" class="card">
+      <h1>No-due Clearance system</h1>
+      <p>Select your login type.</p>
+      <div class="grid-3">
+        <button onclick="openLogin('student')">Login as Student</button>
+        <button onclick="openLogin('faculty')">Login as Faculty</button>
+        <button onclick="openLogin('incharge')">Department Incharge</button>
+      </div>
+      <p class="hint">Default Incharge: <b>DIC01</b> / <b>Dic@123</b></p>
+    </section>
+
+    <section id="login" class="card hidden">
+      <h2 id="loginTitle">Login</h2>
+      <form id="loginForm">
+        <div id="studentFields" class="hidden">
+          <label>USN</label>
+          <input id="usn" placeholder="4MH23IS001" />
+        </div>
+        <div id="facultyFields" class="hidden">
+          <label>Teacher ID</label>
+          <input id="teacherId" placeholder="ISTS01" />
+        </div>
+        <div id="inchargeFields" class="hidden">
+          <label>Incharge ID</label>
+          <input id="inchargeId" placeholder="DIC01" />
+        </div>
+        <label>Password</label>
+        <input id="password" type="password" placeholder="Password" />
+        <div class="actions">
+          <button type="submit">Login</button>
+          <button type="button" class="secondary" onclick="goLanding()">Back</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="studentSetup" class="card hidden"></section>
+    <section id="facultySetup" class="card hidden"></section>
+    <section id="studentDash" class="card hidden"></section>
+    <section id="facultyDash" class="card hidden"></section>
+    <section id="inchargeDash" class="card hidden"></section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
